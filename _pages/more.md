@@ -13,7 +13,7 @@ redirect_from:
   - *National Natural Science Foundation of China (Youth Science Foundation C)* (Jan. 2026 -- Dec. 2028, PI)
   
     Research on Key Technologies of Intelligent Routing for Computing and Network Convergence Scenarios.
-  - *Beijing Natural Science Foundation* (Jan. 2027 -- Dec. 2029, PI)
+  - *Beijing Natural Science Foundation (General Program‌)* (Jan. 2027 -- Dec. 2029, PI)
 
     Research on Computing-Transmission Coordination for Cross-Cluster Migration of KV-Cache of LLMs.
   - *Talent Fund of Beijing Jiaotong University* (Jun. 2026 -- Mar. 2029, PI)
