@@ -34,6 +34,7 @@ redirect_from:
       - [IEEE Internet of Things Journal]()
       - [IEEE Transactions on Network and Service Management]()
       - [IEEE Transactions on Network Science and Engineering]()
+      - [Computer Networks]() 
       - [The Journal of Supercomputing](https://link.springer.com/journal/11227)
       - [Applied Intelligence](https://www.springer.com/journal/10489/)
       - [Cluster Computing]()
