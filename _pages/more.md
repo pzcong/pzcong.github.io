@@ -10,17 +10,16 @@ redirect_from:
 {% include base_path %}
 
 ## Projects:
-  - *National Natural Science Foundation of China (Youth Science Foundation C)* (Jan. 2026 -- Dec. 2028, PI)
-  
+  - *National Natural Science Foundation of China (Youth Science Foundation C)* (Jan. 2026 -- Dec. 2028, PI)  
     Research on Key Technologies of Intelligent Routing for Computing and Network Convergence Scenarios.
-  - *Beijing Natural Science Foundation (General Program‌)* (Jan. 2027 -- Dec. 2029, PI)
-
+    
+  - *Beijing Natural Science Foundation (General Program‌)* (Jan. 2027 -- Dec. 2029, PI)  
     Research on Computing-Transmission Coordination for Cross-Cluster Migration of KV-Cache of LLMs.
-  - *Talent Fund of Beijing Jiaotong University* (Jun. 2026 -- Mar. 2029, PI)
-  
+    
+  - *Talent Fund of Beijing Jiaotong University* (Jun. 2026 -- Mar. 2029, PI)  
     Research on Optimization of Intelligent Service Transmission across Intelligent Computing Centers.
-  - *BUPT Excellent Ph.D. Students Project* (Apr. 2021 -- Apr. 2023, PI)
-
+    
+  - *BUPT Excellent Ph.D. Students Project* (Apr. 2021 -- Apr. 2023, PI)  
     Research on Inter-domain Routing Optimizations.
 
 
