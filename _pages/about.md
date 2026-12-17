@@ -40,6 +40,7 @@ redirect_from:
 -->
 <div>
   <ul>
+    <li>[08/2026]<b>(Paper)</b>: Our paper <i>ConMoE</i> was accepted by <b><i>ICLR'27</i></b>.</li>
     <li>[12/2026]<b>(Project)</b>: The project was approved by <b><i>Beijing Natural Science Foundation</i></b>.</li>
     <li>[08/2026]<b>(Paper)</b>: Our paper <i>RPFQ-ViT</i> was accepted by <b><i>NeurIPS'26</i></b>.</li>
     <li>[08/2026]<b>(Paper)</b>: Our paper <i>FPLQA</i> was accepted by <b><i>EMNLP'26</i></b>.</li>
