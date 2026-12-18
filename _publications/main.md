@@ -11,7 +11,7 @@ redirect_from:
 ## Publications:
 ​("*" indicates equal contribution, "#" indicates the corresponding author.)
 ### 2027:
-  [25]. Yilun Yao, JiaMing Pan, Elsie Dai, **Peizhuang Cong**, Chao-Hsuan Liu, Yaoming Li, Tong Yang. [ConMoE: MoE compression as expert selection and functional assignment](). The Fifteenth International Conference on Learning Representations (ICLR) 2027.
+  [25]. Yilun Yao, JiaMing Pan, Elsie Dai, **Peizhuang Cong#**, Chao-Hsuan Liu, Yaoming Li, Tong Yang#. [ConMoE: MoE compression as expert selection and functional assignment](). The Fifteenth International Conference on Learning Representations (ICLR) 2027.
 
 ### 2026:
 
